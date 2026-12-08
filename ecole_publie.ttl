@@ -1,13 +1,13 @@
 @prefix dbr: <http://dbpedia.org/resource/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ecole: <https://bambekennedy77-boop.github.io/lycee-donnees/ecole_publie.ttl#> .
+@prefix ecole: <https://bambekennedy77-boop.github.io/Lycee-donnees/ecole_publie.ttl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://bambekennedy77-boop.github.io/lycee-donnees/ecole_publie.ttl> a owl:Ontology ;
+<https://bambekennedy77-boop.github.io/Lycee-donnees/ecole_publie.ttl> a owl:Ontology ;
     rdfs:label "Ontologie du lycée"@fr ;
     dcterms:description "Classes, élèves, enseignants, matières et évaluations d'un lycée, avec des villes reliées à Wikidata et DBpedia."@fr ;
     dcterms:title "Ontologie et données d'un lycée"@fr ;

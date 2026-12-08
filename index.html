@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le lycée en données liées</title>
+<style>body{font-family:Arial,sans-serif;max-width:760px;margin:24px auto;padding:0 14px;line-height:1.5}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px 10px;text-align:left}th{background:#eef2f7}
+code{background:#f1f5f9;padding:1px 5px}</style></head><body>
+<h1>Le lycée en données liées</h1>
+<p>Ontologie et données d'un lycée (classes, matières, enseignants, élèves, évaluations), en RDF/OWL. Les villes sont reliées à Wikidata et DBpedia.</p>
+<h2>Télécharger</h2><ul><li><a href="ecole_publie.ttl">ecole_publie.ttl</a> (turtle)</li></ul>
+<h2>Espace de noms</h2><p><code>https://bambekennedy77-boop.github.io/lycee-donnees/ecole_publie.ttl#</code></p>
+<h2>Villes liées à d'autres sources</h2>
+<table><tr><th>Ville</th><th>Wikidata</th><th>DBpedia</th></tr><tr><td>Bafoussam</td><td><a href="http://www.wikidata.org/entity/Q799808">Q799808</a></td><td><a href="http://dbpedia.org/resource/Bafoussam">Bafoussam</a></td></tr><tr><td>Douala</td><td><a href="http://www.wikidata.org/entity/Q132830">Q132830</a></td><td><a href="http://dbpedia.org/resource/Douala">Douala</a></td></tr><tr><td>Garoua</td><td><a href="http://www.wikidata.org/entity/Q157915">Q157915</a></td><td><a href="http://dbpedia.org/resource/Garoua">Garoua</a></td></tr><tr><td>Maroua</td><td><a href="http://www.wikidata.org/entity/Q818824">Q818824</a></td><td><a href="http://dbpedia.org/resource/Maroua">Maroua</a></td></tr><tr><td>Yaoundé</td><td><a href="http://www.wikidata.org/entity/Q3808">Q3808</a></td><td><a href="http://dbpedia.org/resource/Yaoundé">Yaoundé</a></td></tr></table>
+<h2>Exemple de requête SPARQL</h2>
+<pre><code>PREFIX ecole: &lt;https://bambekennedy77-boop.github.io/lycee-donnees/ecole_publie.ttl#&gt;
+SELECT ?nom ?prenom WHERE { ?e a ecole:Eleve ; ecole:nom ?nom ; ecole:prenom ?prenom }</code></pre>
+<p><small>Licence : CC BY 4.0.</small></p>
+</body></html>
